@@ -4,7 +4,7 @@ resources:
   - ../../base
 images:
   - name: agenda-app
-    newName: image-registry.openshift-image-registry.svc:5000/victor-prod/agenda
+    newName: image-registry.openshift-image-registry.svc:5000/victor-dev/agenda
     newTag: v2
 replicas:
   - name: agenda-web
